@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://play777-c193c-default-rtdb.firebaseio.com" crossorigin>
 <link rel="dns-prefetch" href="//www.gstatic.com">
-<title>Play 777 • NX Admin Control</title>
+<title>Play 777 • VIP Admin Control</title>
 <style>
 :root{--bg:#060918;--panel:#10162b;--panel2:#151d37;--line:#283454;--text:#f4f7ff;--muted:#9aa8c7;--cyan:#31e7ff;--purple:#9c6bff;--pink:#ff4db8;--green:#34e6a2;--red:#ff5c78;--gold:#ffd66b}
 *{box-sizing:border-box}
@@ -26,9 +26,9 @@ button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.hidden
 
 .login-card{width:100%;padding:30px 24px;border-radius:25px;background:linear-gradient(155deg,#131b3a,#090d20);position:relative;overflow:hidden;text-align:center}
 
-.nx-logo-wrap{display:inline-flex;align-items:center;justify-content:center;width:74px;height:74px;border-radius:22px;background:linear-gradient(135deg,#0f1736,#1d1442);border:1.5px solid rgba(49,231,255,.5);box-shadow:0 0 22px rgba(49,231,255,.35);margin-bottom:14px;position:relative;will-change:transform;animation:floatLogo 3.2s ease-in-out infinite}
+.vip-logo-wrap{display:inline-flex;align-items:center;justify-content:center;width:74px;height:74px;border-radius:22px;background:linear-gradient(135deg,#0f1736,#1d1442);border:1.5px solid rgba(49,231,255,.5);box-shadow:0 0 22px rgba(49,231,255,.35);margin-bottom:14px;position:relative;will-change:transform;animation:floatLogo 3.2s ease-in-out infinite}
 @keyframes floatLogo{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-.nx-logo-text{font-size:31px;font-weight:900;letter-spacing:1.5px;background:linear-gradient(90deg,#31e7ff,#ffffff,#ff4db8,#ffd66b);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:textShine 3.5s linear infinite;font-family:'Segoe UI',system-ui,sans-serif}
+.vip-logo-text{font-size:31px;font-weight:900;letter-spacing:1.5px;background:linear-gradient(90deg,#31e7ff,#ffffff,#ff4db8,#ffd66b);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:textShine 3.5s linear infinite;font-family:'Segoe UI',system-ui,sans-serif}
 @keyframes textShine{to{background-position:200% center}}
 
 h1,h2,h3,p{margin-top:0}
@@ -123,8 +123,8 @@ h1,h2,h3,p{margin-top:0}
 <div id="login" class="login-wrap">
   <div class="login-box-glow">
     <form class="login-card" id="loginForm">
-      <div class="nx-logo-wrap">
-        <span class="nx-logo-text">NX</span>
+      <div class="vip-logo-wrap">
+        <span class="vip-logo-text">VIP</span>
       </div>
       <h1>Play 777 Admin</h1>
       <p class="muted">সঠিক পাসওয়ার্ড দিয়ে প্রবেশ করুন।</p>
@@ -141,7 +141,7 @@ h1,h2,h3,p{margin-top:0}
 
 <div id="app" class="app hidden">
   <aside class="sidebar">
-    <div class="brand"><div class="logo">NX</div><div><strong>Play 777</strong><small>ADMIN NX</small></div></div>
+    <div class="brand"><div class="logo">VIP</div><div><strong>Play 777</strong><small>ADMIN VIP</small></div></div>
     <nav class="nav">
       <button class="active" data-page="dashboard"><span class="ico">▦</span> ড্যাশবোর্ড</button>
       <button data-page="requests"><span class="ico">⇄</span> ডিপোজিট / উইথড্র</button>
@@ -150,7 +150,7 @@ h1,h2,h3,p{margin-top:0}
       <button data-page="turnover" type="button"><span class="ico">↻</span> UID টার্নওভার</button>
       <button data-page="account-tools" type="button"><span class="ico">🔐</span> UID অ্যাকাউন্ট / পাসওয়ার্ড রিসেট</button>
     </nav>
-    <div class="sidebar-bottom"><p class="muted">Realtime Server • NX Security</p><button class="btn secondary small" id="logoutBtn">লগআউট</button></div>
+    <div class="sidebar-bottom"><p class="muted">Realtime Server • VIP Security</p><button class="btn secondary small" id="logoutBtn">লগআউট</button></div>
   </aside>
   <main class="main">
     <header class="topbar"><div><h1 id="pageTitle">ড্যাশবোর্ড</h1><p>ওয়েবসাইটের সঙ্গে লাইভ ডেটা সিঙ্ক করা হচ্ছে</p></div><div class="live"><span class="dot"></span><span id="connectionText">সংযোগ হচ্ছে…</span></div></header>
@@ -250,7 +250,7 @@ h1,h2,h3,p{margin-top:0}
       </div>
     </section>
 
-    <footer class="muted" style="margin-top:24px">Play 777 Admin • NX Security System</footer>
+    <footer class="muted" style="margin-top:24px">Play 777 Admin • VIP Security System</footer>
   </main>
 </div>
 
@@ -281,7 +281,7 @@ const firebaseConfig = {
   projectId: "play777-c193c",
   storageBucket: "play777-c193c.firebasestorage.app",
   messagingSenderId: "1007630249854",
-  appId: "1:1007630249854:web:8336578f01e75a5f4b2e15",
+  appId: "1:1007630249854:web:f0cf61275778619b9d4d2f",
   measurementId: "G-WCF9DQ7BDF"
 };
 const app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
@@ -530,16 +530,16 @@ function getCancelReason(x){
 }
 
 function getDeviceId(){
-  let id = localStorage.getItem('nx_admin_device_id');
+  let id = localStorage.getItem('vip_admin_device_id');
   if(!id){
-    id = 'NX-' + Math.random().toString(36).substring(2,10).toUpperCase() + '-' + Date.now().toString(36).toUpperCase();
-    localStorage.setItem('nx_admin_device_id', id);
+    id = 'VIP-' + Math.random().toString(36).substring(2,10).toUpperCase() + '-' + Date.now().toString(36).toUpperCase();
+    localStorage.setItem('vip_admin_device_id', id);
   }
   return id;
 }
 
 function forceLogout(reasonMsg){
-  localStorage.removeItem('nx_admin_session');
+  localStorage.removeItem('vip_admin_session');
   if(expiryInterval) clearInterval(expiryInterval);
   $('app').classList.add('hidden');
   $('login').classList.remove('hidden');
@@ -554,7 +554,7 @@ function startExpiryWatcher(){
   if(expiryInterval) clearInterval(expiryInterval);
   serverCheckTick = 0;
   expiryInterval = setInterval(async () => {
-    const raw = localStorage.getItem('nx_admin_session');
+    const raw = localStorage.getItem('vip_admin_session');
     if(!raw){ forceLogout(); return; }
     let sess;
     try{ sess = JSON.parse(raw); }catch(e){ forceLogout(); return; }
@@ -645,7 +645,7 @@ $('loginForm').addEventListener('submit', async e => {
       expiresAt: keyData.expiresAt || null,
       loginAt: new Date().toISOString()
     };
-    localStorage.setItem('nx_admin_session', JSON.stringify(sessionPayload));
+    localStorage.setItem('vip_admin_session', JSON.stringify(sessionPayload));
 
     $('login').classList.add('hidden');
     $('app').classList.remove('hidden');
@@ -1066,13 +1066,13 @@ $('saveAccountPasswordReset')?.addEventListener('click',async()=>{
 });
 
 (function initSession(){
-  const raw = localStorage.getItem('nx_admin_session');
+  const raw = localStorage.getItem('vip_admin_session');
   if(!raw) return;
   try{
     const sess = JSON.parse(raw);
     if(sess && sess.unlocked){
       if(sess.expiresAt && new Date(sess.expiresAt).getTime() <= Date.now()){
-        localStorage.removeItem('nx_admin_session');
+        localStorage.removeItem('vip_admin_session');
         return;
       }
       $('login').classList.add('hidden');
@@ -1081,7 +1081,7 @@ $('saveAccountPasswordReset')?.addEventListener('click',async()=>{
       startExpiryWatcher();
     }
   }catch(e){
-    localStorage.removeItem('nx_admin_session');
+    localStorage.removeItem('vip_admin_session');
   }
 })();
 </script>
